@@ -41,7 +41,7 @@ const page = `<!doctype html>
 </script></body></html>`;
 
 // The catalog: the price the cart API accepts. The page above shows its own copy of the prices.
-const CATALOG = { "sku-1": "19.00", "sku-2": "6.50", "sku-3": "11.00" };
+const CATALOG = { "sku-1": "21.00", "sku-2": "6.50", "sku-3": "11.00" };
 
 // The first request after start is slow (a cold cache), so a test with a short timeout fails once.
 let warm = false;
