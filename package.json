@@ -8,7 +8,7 @@
     "test": "playwright test"
   },
   "devDependencies": {
-    "@lookhere/playwright": "^0.1.0",
+    "@lookhere/playwright": "^0.1.1",
     "@playwright/test": "1.65.1"
   }
 }
