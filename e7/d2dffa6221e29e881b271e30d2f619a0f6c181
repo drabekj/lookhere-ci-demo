@@ -1,0 +1,21 @@
+.github/workflows/e2e.yml
+  s_cb912ccbdd5d16::t_5ad167b37eebd9 24
+README.md
+  s_cb912ccbdd5d16::t_6fc14954a55b55 23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e7d2dffa6221e29e881b271e30d2f619a0f6c181",
+  "prompts": {},
+  "sessions": {
+    "s_cb912ccbdd5d16": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9d0fac53-9c30-41da-ba86-1867080497de",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Jan Drabek <drabek.honza@gmail.com>"
+    }
+  }
+}
