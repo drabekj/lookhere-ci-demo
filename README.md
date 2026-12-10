@@ -20,7 +20,7 @@ reporter: [["list"], ["@lookhere/playwright/reporter"]],
 import { test, expect } from "@lookhere/playwright";
 ```
 
-The workflow is [.github/workflows/e2e.yml](.github/workflows/e2e.yml). It uploads `lookhere-report/` as an artifact. `GITHUB_TOKEN` is only for the PR comment.
+The workflow is [.github/workflows/e2e.yml](.github/workflows/e2e.yml). The [LookHere action](https://github.com/drabekj/lookhere-ci-action) keeps `lookhere-report/` as an artifact. `GITHUB_TOKEN` is only for the PR comment.
 
 ## Run it locally
 

@@ -21,9 +21,5 @@ jobs:
       - run: npx playwright test
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}   # optional: the PR comment
-      - uses: actions/upload-artifact@v4
+      - uses: drabekj/lookhere-ci-action@v1   # keeps lookhere-report/ as an artifact
         if: ${{ !cancelled() }}
-        with:
-          name: lookhere-report
-          path: lookhere-report/
-          if-no-files-found: ignore
