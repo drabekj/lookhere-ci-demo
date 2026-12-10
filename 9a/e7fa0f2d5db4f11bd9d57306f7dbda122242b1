@@ -1,0 +1,19 @@
+package.json
+  s_cb912ccbdd5d16::t_28ab16c7c2ec37 11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "9ae7fa0f2d5db4f11bd9d57306f7dbda122242b1",
+  "prompts": {},
+  "sessions": {
+    "s_cb912ccbdd5d16": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9d0fac53-9c30-41da-ba86-1867080497de",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Jan Drabek <drabek.honza@gmail.com>"
+    }
+  }
+}
