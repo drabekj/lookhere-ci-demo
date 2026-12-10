@@ -1,0 +1,19 @@
+server.mjs
+  s_cb912ccbdd5d16::t_c77285a18d22c5 44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "dcfd335328703b189fb1e508288e9378ec26ac00",
+  "prompts": {},
+  "sessions": {
+    "s_cb912ccbdd5d16": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9d0fac53-9c30-41da-ba86-1867080497de",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Jan Drabek <drabek.honza@gmail.com>"
+    }
+  }
+}
