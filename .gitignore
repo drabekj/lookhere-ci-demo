@@ -1,0 +1,4 @@
+test-results/
+lookhere-report/
+playwright-report/
+node_modules/

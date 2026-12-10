@@ -1,0 +1,14 @@
+{
+  "name": "lookhere-ci-demo",
+  "private": true,
+  "type": "module",
+  "description": "A demo shop with Playwright tests. LookHere records each failed test in CI.",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@lookhere/playwright": "^0.1.0",
+    "@playwright/test": "1.65.1"
+  }
+}
